@@ -5,5 +5,6 @@
 ## เริ่มต้น
 
 1. กด **Use this template** แล้วเลือก **Create a new repository** (ไม่ใช้ Fork และไม่ clone repo กลางโดยตรง)
-2. ตั้งชื่อ `devops-lab07-<username>` เลือก **Public**
+2. ตั้งชื่อ `devops-lab07-dowadee` เลือก **Public**
 3. clone repository ของตนเอง แล้วทำตามใบงาน
+ทดสอบ paths-ignore
