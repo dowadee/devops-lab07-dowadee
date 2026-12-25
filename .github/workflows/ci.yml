@@ -11,11 +11,6 @@ on:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        python: [ "3.11", "3.12", "3.13" ]
-
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -28,6 +23,10 @@ jobs:
   test:
     needs: lint            # รอ lint ผ่านก่อน
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: [ "3.11", "3.12", "3.13" ]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
