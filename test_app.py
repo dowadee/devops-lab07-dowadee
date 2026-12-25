@@ -1,4 +1,6 @@
-from app import add, multiply, subtract
+import pytest
+
+from app import add, divide, multiply, power, subtract
 
 
 def test_add():
@@ -11,3 +13,16 @@ def test_subtract():
 
 def test_multiply():
     assert multiply(4, 3) == 12
+
+
+def test_divide():
+    assert divide(6, 3) == 2
+ 
+ 
+def test_divide_by_zero():
+    with pytest.raises(ValueError):
+        divide(1, 0)
+ 
+ 
+def test_power():
+    assert power(2, 3) == 8
