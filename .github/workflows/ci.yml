@@ -17,5 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
+        with:                      # เพิ่ม
+          python-version: "3.12"   # เพิ่ม
       - run: pip install -r requirements.txt
       - run: pytest -v
