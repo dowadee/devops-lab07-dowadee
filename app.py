@@ -1,3 +1,6 @@
+from itertools import batched
+
+
 def add(a, b):
     return a + b
 
@@ -18,3 +21,11 @@ def divide(a, b):
 
 def power(a, b):
     return a**b
+
+
+def chunk(items, size):
+    return [list(group) for group in batched(items, size)]
+# test_app.py: เพิ่ม chunk ในบรรทัด from app import ... แล้วต่อท้ายไฟล์
+ 
+def test_chunk():
+    assert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]
