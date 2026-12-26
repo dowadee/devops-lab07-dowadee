@@ -1,6 +1,6 @@
 import pytest
 
-from app import add, divide, multiply, power, subtract, chunk
+from app import add, chunk, divide, multiply, power, subtract
 
 
 def test_add():
@@ -30,4 +30,3 @@ def test_power():
 
 def test_chunk():
     assert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]
-

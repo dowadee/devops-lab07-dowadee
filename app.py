@@ -23,5 +23,5 @@ def power(a, b):
     return a**b
 
 
-def chunk(items, size):              # เพิ่มท้ายไฟล์
+def chunk(items, size):  # เพิ่มท้ายไฟล์
     return [list(group) for group in batched(items, size)]
