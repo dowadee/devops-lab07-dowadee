@@ -1,6 +1,3 @@
-from itertools import batched
-
-
 def add(a, b):
     return a + b
 
@@ -23,5 +20,5 @@ def power(a, b):
     return a**b
 
 
-def chunk(items, size):  # เพิ่มท้ายไฟล์
-    return [list(group) for group in batched(items, size)]
+def chunk(items, size):
+    return [items[i : i + size] for i in range(0, len(items), size)]
