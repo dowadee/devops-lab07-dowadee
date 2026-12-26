@@ -23,9 +23,5 @@ def power(a, b):
     return a**b
 
 
-def chunk(items, size):
+def chunk(items, size):              # เพิ่มท้ายไฟล์
     return [list(group) for group in batched(items, size)]
-# test_app.py: เพิ่ม chunk ในบรรทัด from app import ... แล้วต่อท้ายไฟล์
- 
-def test_chunk():
-    assert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]
